@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "item_id": "margherita",
+    "item_name": "Margherita pizza",
+    "quantity": 2,
+    "customer": "Sam",
+    "total": 24,
+    "status": "placed"
+  },
+  {
+    "id": 2,
+    "item_id": "pasta",
+    "item_name": "Pasta alfredo",
+    "quantity": 1,
+    "customer": "Lasya",
+    "total": 14,
+    "status": "placed"
+  },
+  {
+    "id": 3,
+    "item_id": "tiramisu",
+    "item_name": "Tiramisu",
+    "quantity": 1,
+    "customer": "Lasya",
+    "total": 7,
+    "status": "placed"
+  }
+]

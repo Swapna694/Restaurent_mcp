@@ -1,0 +1,11 @@
+[
+  {"id": "margherita", "name": "Margherita pizza", "price": 12},
+  {"id": "pepperoni", "name": "Pepperoni pizza", "price": 14},
+  {"id": "pasta", "name": "Pasta alfredo", "price": 14},
+  {"id": "lasagna", "name": "Lasagna", "price": 16},
+  {"id": "salad", "name": "House salad", "price": 8},
+  {"id": "garlic_bread", "name": "Garlic bread", "price": 5},
+  {"id": "tiramisu", "name": "Tiramisu", "price": 7},
+  {"id": "soda", "name": "Soda", "price": 3},
+  {"id": "iced_tea", "name": "Iced tea", "price": 3}
+]
